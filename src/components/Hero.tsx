@@ -77,8 +77,8 @@ const Hero = () => {
             {/* Social Links */}
             <div className="flex gap-4 pt-4">
               {[
-                { icon: <Github className="h-5 w-5" />, href: "#" },
-                { icon: <Linkedin className="h-5 w-5" />, href: "#" }
+        { icon: <Github className="h-5 w-5" />, href: "https://github.com/Jheremy0325" },
+                        { icon: <Linkedin className="h-5 w-5" />, href: "https://www.linkedin.com/in/jheremy-alois-ponte-martel-28061b338" }
               ].map((social, index) => (
                 <Button
                   key={index}
